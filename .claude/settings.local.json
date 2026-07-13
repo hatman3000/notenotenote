@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(nslookup -type=SRV _mongodb._tcp.notepad.swbkfjb.mongodb.net)",
+      "Bash(nslookup notepad.swbkfjb.mongodb.net)",
+      "Bash(ping -n 2 8.8.8.8)",
+      "Bash(nslookup *)",
+      "PowerShell(Resolve-DnsName *)",
+      "PowerShell(Start-Process -FilePath \"node\" -ArgumentList \"src/server.js\" -WorkingDirectory \"C:\\\\deploy\\\\backend\" -RedirectStandardOutput \"C:\\\\deploy\\\\backend\\\\out.log\" -RedirectStandardError \"C:\\\\deploy\\\\backend\\\\err.log\" -PassThru | Select-Object -ExpandProperty Id)",
+      "PowerShell(node -e \"const dns=require\\('dns'\\); dns.setServers\\(['8.8.8.8']\\); dns.resolveSrv\\('_mongodb._tcp.notepad.swbkfjb.mongodb.net', \\(err,res\\)=>{ if\\(err\\) console.log\\('ERR', err.message\\); else console.log\\('OK', res\\); }\\);\")",
+      "PowerShell(Stop-Process *)",
+      "Bash(npx --yes create-next-app@latest . --js --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Skill(run)",
+      "Bash(timeout 40 bash -c 'until curl -sf http://localhost:5000/api/health >/dev/null 2>&1; do sleep 1; done')",
+      "Bash(timeout 60 bash -c 'until curl -sf http://localhost:3000 >/dev/null 2>&1; do sleep 1; done')",
+      "Bash(npm ls *)",
+      "Bash(npx --yes playwright --version)",
+      "Bash(npx playwright *)",
+      "Bash(node *)",
+      "Bash(rm /c/deploy/frontend/test-app.js)",
+      "Bash(npm init *)",
+      "PowerShell(Get-NetTCPConnection *)"
+    ]
+  }
+}
